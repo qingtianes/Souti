@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/qingtianes/Souti/releases/latest">
-    <img src="https://img.shields.io/badge/Release-v2.0.0-1D9E75?style=for-the-badge&logo=android&logoColor=white" alt="Latest Release v2.0.0">
+    <img src="https://img.shields.io/badge/Release-v2.1.0-1D9E75?style=for-the-badge&logo=android&logoColor=white" alt="Latest Release v2.1.0">
   </a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/HarmonyOS-%E5%8D%93%E6%98%93%E9%80%9A%E5%AE%9E%E6%B5%8B-0F766E?style=for-the-badge" alt="HarmonyOS 卓易通实测">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qingtianes/Souti/releases/latest"><strong>⬇️ 前往下载 v2.0.0 正式版 APK</strong></a>
+  <a href="https://github.com/qingtianes/Souti/releases/latest"><strong>⬇️ 前往下载 v2.1.0 正式版 APK</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#一发入魂核心流程">核心流程</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -42,11 +42,11 @@
 
 ---
 
-## 为什么选择 Souti v2.0？
+## 为什么选择 Souti v2.1？
 
 | 核心维度 | 亮点说明 |
 | :--- | :--- |
-| 🔒 **100% 本机离线隐私** | 题库解析、离线中文 OCR、题目匹配、佛脚导出全部在本机完成；无账号系统、无云端上传，已关闭系统云备份与换机数据迁移 |
+| 🔒 **系统级 100% 离线隐私** | 已在系统清单层强制移除 `INTERNET` 联网权限；题库解析、离线中文 OCR、题目匹配、佛脚导出全部在本机完成；无账号系统、无云端上传，已关闭系统云备份与换机数据迁移 |
 | ⚡ **浮窗 · 读屏 · 扫码三合一** | **浮窗**拖动丝滑跟手、切题连续追识；**读屏**整屏多题按序排布、自窗遮罩防自读；**扫码**紧凑零变形宽幅取景带（75%–82% 超大答案区），暂停/关闭即刻释放相机 |
 | 📄 **多格式与图文公式通吃** | 支持 `.txt`（UTF-8 / UTF-16 / GB18030 自动识别）、`.docx`、`.xls` 与**文字版 `.pdf`**，原序保留题干图、答案图与选项 A–G 公式图 |
 | 🎯 **高容错智能匹配引擎** | 统一 `0～100` 相关度评分；支持题干片段、乱序选项、计算题关键数字加权与正确答案正文反查，应对 OCR 错字更稳健 |
@@ -100,32 +100,32 @@
 
 请始终仅从本仓库的 [**Releases 页面**](https://github.com/qingtianes/Souti/releases/latest) 获取正式安装包，切勿安装来历不明的二次打包文件。
 
-- **当前正式版**：[`v2.0.0`](https://github.com/qingtianes/Souti/releases/tag/v2.0.0)（`Souti-v2.0.0-release.apk`，`42.32 MB`）
-- **覆盖升级**：支持直接覆盖安装在 `v1.2.0` 上，首次启动自动无损迁移旧题库、勾选状态、PDF 图片与全部设置/深浅主题。
+- **当前正式版**：[`v2.1.0`](https://github.com/qingtianes/Souti/releases/tag/v2.1.0)（`Souti-v2.1.0-release.apk`，`42.35 MB`）
+- **覆盖升级**：支持直接覆盖安装在 `v1.2.0` / `v2.0.0` 上，首次启动自动无损迁移旧题库、勾选状态、PDF 图片与全部设置/深浅主题。
 - **系统要求**：Android 8.0 及以上（API 26+），内置 `arm64-v8a` / `armeabi-v7a` / `x86_64`。
 
 <details>
-<summary><strong>🔐 展开查看 v2.0.0 安装包 SHA-256 与校验命令</strong></summary>
+<summary><strong>🔐 展开查看 v2.1.0 安装包 SHA-256 与校验命令</strong></summary>
 
 <br>
 
-- 文件名：`Souti-v2.0.0-release.apk`（`44,378,001` 字节）
+- 文件名：`Souti-v2.1.0-release.apk`（`44,408,825` 字节）
 - SHA-256：
 
 ```text
-1FC79DBB557A013BB725624971E227113799E37963CBD40BE0F75198D2231426
+C8620534CE99A3955E311E2253BE0284D9F52658580769C32847CA64F493D21E
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\Souti-v2.0.0-release.apk -Algorithm SHA256
+Get-FileHash .\Souti-v2.1.0-release.apk -Algorithm SHA256
 ```
 
 macOS / Linux 校验：
 
 ```bash
-sha256sum Souti-v2.0.0-release.apk
+sha256sum Souti-v2.1.0-release.apk
 ```
 
 </details>
@@ -134,12 +134,11 @@ sha256sum Souti-v2.0.0-release.apk
 
 ## 开发预告与路线图
 
-> 以下为正在内部开发与真机打磨中的后续版本预告，尚未公开发布安装包；当前正式下载请以上方 **`v2.0.0`** 为准。
+> 以下为正在内部开发与真机打磨中的后续平台路线，尚未公开发布安装包；Android 正式版请下载上方 **`v2.1.0`**。
 
 | 路线 | 预计亮点 | 当前状态 |
 | :--- | :--- | :---: |
-| **Android `v2.1`** | 统一视觉骨架与 **4 套浅色 / 夜间双色皮肤（共 8 主题）**；正确答案整行高亮与透明沉浸式状态栏；全新 **浅色 2.5D 立体玻璃方块图标**；进一步增强 DOCX 自动编号与媒体图、行内/换行选项、PDF 断句及 `.xls` 三列判断/填空解析 | 开发与验证中 |
-| **HarmonyOS 原生版** | 基于 **HarmonyOS 7.0（API 26）** 独立原生开发（独立包名，可与卓易通共存），支持 `TXT` / `DOCX` / `PDFKit` 导入、**整屏读屏搜题（整页按序输出 + 防自读 + 折叠手搜防误切）** 与满版浅色自适应图标 | 内部真机实测中 |
+| **HarmonyOS 原生版** | 基于 **HarmonyOS 7.0（API 26）** 独立原生开发（独立包名，可与卓易通共存），支持 `TXT` / `DOCX` / `PDFKit` 导入、**整屏读屏搜题（整页按序输出 + 防自读 + 折叠手搜防误切 + 选项图片显示）** 与满版浅色自适应图标 | 内部真机实测中 |
 
 - **HarmonyOS 已知边界说明**：受系统平台限制，手机端不提供透明框扫与折叠外屏适配；`.xls` 与佛脚导出仍在开发中；摄像头扫描模块暂保持冻结。
 
