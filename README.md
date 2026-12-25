@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/qingtianes/Souti/releases/latest">
-    <img src="https://img.shields.io/badge/Release-v2.1.0-1D9E75?style=for-the-badge&logo=android&logoColor=white" alt="Latest Release v2.1.0">
+    <img src="https://img.shields.io/badge/Release-v2.1.1-1D9E75?style=for-the-badge&logo=android&logoColor=white" alt="Latest Release v2.1.1">
   </a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/HarmonyOS-%E5%8D%93%E6%98%93%E9%80%9A%E5%AE%9E%E6%B5%8B-0F766E?style=for-the-badge" alt="HarmonyOS 卓易通实测">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qingtianes/Souti/releases/latest"><strong>⬇️ 前往下载 v2.1.0 正式版 APK</strong></a>
+  <a href="https://github.com/qingtianes/Souti/releases/latest"><strong>⬇️ 前往下载 v2.1.1 正式版 APK</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#一发入魂核心流程">核心流程</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -100,32 +100,32 @@
 
 请始终仅从本仓库的 [**Releases 页面**](https://github.com/qingtianes/Souti/releases/latest) 获取正式安装包，切勿安装来历不明的二次打包文件。
 
-- **当前正式版**：[`v2.1.0`](https://github.com/qingtianes/Souti/releases/tag/v2.1.0)（`Souti-v2.1.0-release.apk`，`42.35 MB`）
-- **覆盖升级**：支持直接覆盖安装在 `v1.2.0` / `v2.0.0` 上，首次启动自动无损迁移旧题库、勾选状态、PDF 图片与全部设置/深浅主题。
+- **当前正式版**：[`v2.1.1`](https://github.com/qingtianes/Souti/releases/tag/v2.1.1)（`Souti-v2.1.1-release.apk`，`42.35 MB`）
+- **覆盖升级**：支持直接覆盖安装在 `v1.2.0` / `v2.0.0` / `v2.1.0` 上，首次启动自动无损迁移旧题库、勾选状态、富媒体图片与全部设置/深浅主题。
 - **系统要求**：Android 8.0 及以上（API 26+），内置 `arm64-v8a` / `armeabi-v7a` / `x86_64`。
 
 <details>
-<summary><strong>🔐 展开查看 v2.1.0 安装包 SHA-256 与校验命令</strong></summary>
+<summary><strong>🔐 展开查看 v2.1.1 安装包 SHA-256 与校验命令</strong></summary>
 
 <br>
 
-- 文件名：`Souti-v2.1.0-release.apk`（`44,408,825` 字节）
+- 文件名：`Souti-v2.1.1-release.apk`（`44,408,821` 字节）
 - SHA-256：
 
 ```text
-C8620534CE99A3955E311E2253BE0284D9F52658580769C32847CA64F493D21E
+D7434F990432C5140B9F19B780FEAF74A3A91B9830D428B3E65188CD17381786
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\Souti-v2.1.0-release.apk -Algorithm SHA256
+Get-FileHash .\Souti-v2.1.1-release.apk -Algorithm SHA256
 ```
 
 macOS / Linux 校验：
 
 ```bash
-sha256sum Souti-v2.1.0-release.apk
+sha256sum Souti-v2.1.1-release.apk
 ```
 
 </details>
@@ -134,7 +134,7 @@ sha256sum Souti-v2.1.0-release.apk
 
 ## 开发预告与路线图
 
-> 以下为正在内部开发与真机打磨中的后续平台路线，尚未公开发布安装包；Android 正式版请下载上方 **`v2.1.0`**。
+> 以下为正在内部开发与真机打磨中的后续平台路线，尚未公开发布安装包；Android 正式版请下载上方 **`v2.1.1`**。
 
 | 路线 | 预计亮点 | 当前状态 |
 | :--- | :--- | :---: |
